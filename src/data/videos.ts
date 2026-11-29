@@ -3220,8 +3220,10 @@ const videos: Video[] = [
   { id: "v3210", title: "He Fell for the Oldest Trick in the Book", thumbnailId: "_H2RApQS9dI", added: "2026-11-27" },
   { id: "v3211", title: "Don't Love That", thumbnailId: "suhpV9r5a7U", added: "2026-11-28" },
   { id: "v3212", title: "They Found a New Level of Degeneracy", thumbnailId: "3Se38gaFk8I", added: "2026-11-28" },
-  { id: "v3213", title: "They Found a New Level of Degeneracy", thumbnailId: "3Se38gaFk8I", added: "2026-11-28" },
-  { id: "v3214", title: "Don't Love That", thumbnailId: "suhpV9r5a7U", added: "2026-11-28" },
+  { id: "v3213", title: "Worst Finale Ever Just Came Out", thumbnailId: "BYK-3hNcYLc", added: "2026-11-29" },
+  { id: "v3214", title: "Scammers Continue to Exploit the System", thumbnailId: "GdPYOEb_YPc", added: "2026-11-29" },
+  { id: "v3215", title: "Worst Finale Ever Just Came Out", thumbnailId: "BYK-3hNcYLc", added: "2026-11-29" },
+  { id: "v3216", title: "Scammers Continue to Exploit the System", thumbnailId: "GdPYOEb_YPc", added: "2026-11-29" },
 ]
 
 export function getAllVideos(): Video[] {
