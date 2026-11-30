@@ -3222,8 +3222,12 @@ const videos: Video[] = [
   { id: "v3212", title: "They Found a New Level of Degeneracy", thumbnailId: "3Se38gaFk8I", added: "2026-11-28" },
   { id: "v3213", title: "Worst Finale Ever Just Came Out", thumbnailId: "BYK-3hNcYLc", added: "2026-11-29" },
   { id: "v3214", title: "Scammers Continue to Exploit the System", thumbnailId: "GdPYOEb_YPc", added: "2026-11-29" },
-  { id: "v3215", title: "Worst Finale Ever Just Came Out", thumbnailId: "BYK-3hNcYLc", added: "2026-11-29" },
-  { id: "v3216", title: "Scammers Continue to Exploit the System", thumbnailId: "GdPYOEb_YPc", added: "2026-11-29" },
+  { id: "v3215", title: "Another One", thumbnailId: "ejGWzx2ly-A", added: "2026-11-30" },
+  { id: "v3216", title: "This is a Wild Change", thumbnailId: "DMWPo15fGsQ", added: "2026-11-30" },
+  { id: "v3217", title: "He Got Caught Again", thumbnailId: "a1-2yXPmTDk", added: "2026-11-30" },
+  { id: "v3218", title: "This is a Wild Change", thumbnailId: "DMWPo15fGsQ", added: "2026-11-30" },
+  { id: "v3219", title: "He Got Caught Again", thumbnailId: "a1-2yXPmTDk", added: "2026-11-30" },
+  { id: "v3220", title: "Another One", thumbnailId: "ejGWzx2ly-A", added: "2026-11-30" },
 ]
 
 export function getAllVideos(): Video[] {
