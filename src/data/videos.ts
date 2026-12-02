@@ -3225,9 +3225,10 @@ const videos: Video[] = [
   { id: "v3215", title: "Another One", thumbnailId: "ejGWzx2ly-A", added: "2026-11-30" },
   { id: "v3216", title: "This is a Wild Change", thumbnailId: "DMWPo15fGsQ", added: "2026-11-30" },
   { id: "v3217", title: "He Got Caught Again", thumbnailId: "a1-2yXPmTDk", added: "2026-11-30" },
-  { id: "v3218", title: "This is a Wild Change", thumbnailId: "DMWPo15fGsQ", added: "2026-11-30" },
-  { id: "v3219", title: "He Got Caught Again", thumbnailId: "a1-2yXPmTDk", added: "2026-11-30" },
-  { id: "v3220", title: "Another One", thumbnailId: "ejGWzx2ly-A", added: "2026-11-30" },
+  { id: "v3218", title: "Wild Boat Accident", thumbnailId: "00S5a_F2ndU", added: "2026-12-02" },
+  { id: "v3219", title: "Flying Has Been Turned Off for Now", thumbnailId: "1sK5XEQPibk", added: "2026-12-02" },
+  { id: "v3220", title: "Wild Boat Accident", thumbnailId: "00S5a_F2ndU", added: "2026-12-02" },
+  { id: "v3221", title: "Flying Has Been Turned Off for Now", thumbnailId: "1sK5XEQPibk", added: "2026-12-02" },
 ]
 
 export function getAllVideos(): Video[] {
