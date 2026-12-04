@@ -3229,8 +3229,10 @@ const videos: Video[] = [
   { id: "v3219", title: "Flying Has Been Turned Off for Now", thumbnailId: "1sK5XEQPibk", added: "2026-12-02" },
   { id: "v3220", title: "Something Bad Happened", thumbnailId: "AjZsurndgiI", added: "2026-12-03" },
   { id: "v3221", title: "Atlanta Review", thumbnailId: "GPGRW8Ari7c", added: "2026-12-03" },
-  { id: "v3222", title: "Something Bad Happened", thumbnailId: "AjZsurndgiI", added: "2026-12-03" },
-  { id: "v3223", title: "Atlanta Review", thumbnailId: "GPGRW8Ari7c", added: "2026-12-03" },
+  { id: "v3222", title: "Game Awards Nominees Situation", thumbnailId: "DdgyuKVIhNY", added: "2026-12-04" },
+  { id: "v3223", title: "Father Unleashes Unthinkable Chaos", thumbnailId: "TFwEA2H_0Tw", added: "2026-12-04" },
+  { id: "v3224", title: "Game Awards Nominees Situation", thumbnailId: "DdgyuKVIhNY", added: "2026-12-04" },
+  { id: "v3225", title: "Father Unleashes Unthinkable Chaos", thumbnailId: "TFwEA2H_0Tw", added: "2026-12-04" },
 ]
 
 export function getAllVideos(): Video[] {
