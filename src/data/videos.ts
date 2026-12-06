@@ -3232,7 +3232,10 @@ const videos: Video[] = [
   { id: "v3222", title: "Game Awards Nominees Situation", thumbnailId: "DdgyuKVIhNY", added: "2026-12-04" },
   { id: "v3223", title: "Father Unleashes Unthinkable Chaos", thumbnailId: "TFwEA2H_0Tw", added: "2026-12-04" },
   { id: "v3224", title: "They Finally Used It", thumbnailId: "yai54G8A6DQ", added: "2026-12-05" },
-  { id: "v3225", title: "They Finally Used It", thumbnailId: "yai54G8A6DQ", added: "2026-12-05" },
+  { id: "v3225", title: "T-Pain Took Me on an Adventure", thumbnailId: "tdt8Oxi139o", added: "2026-12-06" },
+  { id: "v3226", title: "Had This Idea for 3 Years and Finally Showing It", thumbnailId: "Qcwrm050AgM", added: "2026-12-06" },
+  { id: "v3227", title: "Had This Idea for 3 Years and Finally Showing It", thumbnailId: "Qcwrm050AgM", added: "2026-12-06" },
+  { id: "v3228", title: "T-Pain Took Me on an Adventure", thumbnailId: "tdt8Oxi139o", added: "2026-12-06" },
 ]
 
 export function getAllVideos(): Video[] {
