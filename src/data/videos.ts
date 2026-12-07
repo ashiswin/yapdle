@@ -3234,8 +3234,12 @@ const videos: Video[] = [
   { id: "v3224", title: "They Finally Used It", thumbnailId: "yai54G8A6DQ", added: "2026-12-05" },
   { id: "v3225", title: "T-Pain Took Me on an Adventure", thumbnailId: "tdt8Oxi139o", added: "2026-12-06" },
   { id: "v3226", title: "Had This Idea for 3 Years and Finally Showing It", thumbnailId: "Qcwrm050AgM", added: "2026-12-06" },
-  { id: "v3227", title: "Had This Idea for 3 Years and Finally Showing It", thumbnailId: "Qcwrm050AgM", added: "2026-12-06" },
-  { id: "v3228", title: "T-Pain Took Me on an Adventure", thumbnailId: "tdt8Oxi139o", added: "2026-12-06" },
+  { id: "v3227", title: "My Thoughts on the New Hunger Games Movie", thumbnailId: "2zxjlj3afuQ", added: "2026-12-07" },
+  { id: "v3228", title: "Does GTA 6 Live Up to the Hype", thumbnailId: "Bhti3dZCtXM", added: "2026-12-07" },
+  { id: "v3229", title: "So GTA 6 is Finally Here", thumbnailId: "vUPR8jtzzzQ", added: "2026-12-07" },
+  { id: "v3230", title: "My Thoughts on the New Hunger Games Movie", thumbnailId: "2zxjlj3afuQ", added: "2026-12-07" },
+  { id: "v3231", title: "Does GTA 6 Live Up to the Hype", thumbnailId: "Bhti3dZCtXM", added: "2026-12-07" },
+  { id: "v3232", title: "So GTA 6 is Finally Here", thumbnailId: "vUPR8jtzzzQ", added: "2026-12-07" },
 ]
 
 export function getAllVideos(): Video[] {
