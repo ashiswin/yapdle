@@ -3237,9 +3237,8 @@ const videos: Video[] = [
   { id: "v3227", title: "My Thoughts on the New Hunger Games Movie", thumbnailId: "2zxjlj3afuQ", added: "2026-12-07" },
   { id: "v3228", title: "Does GTA 6 Live Up to the Hype", thumbnailId: "Bhti3dZCtXM", added: "2026-12-07" },
   { id: "v3229", title: "So GTA 6 is Finally Here", thumbnailId: "vUPR8jtzzzQ", added: "2026-12-07" },
-  { id: "v3230", title: "My Thoughts on the New Hunger Games Movie", thumbnailId: "2zxjlj3afuQ", added: "2026-12-07" },
-  { id: "v3231", title: "Does GTA 6 Live Up to the Hype", thumbnailId: "Bhti3dZCtXM", added: "2026-12-07" },
-  { id: "v3232", title: "So GTA 6 is Finally Here", thumbnailId: "vUPR8jtzzzQ", added: "2026-12-07" },
+  { id: "v3230", title: "I'm Getting Very Wacky in GTA 6", thumbnailId: "T22J5oICxb8", added: "2026-12-08" },
+  { id: "v3231", title: "I'm Getting Very Wacky in GTA 6", thumbnailId: "T22J5oICxb8", added: "2026-12-08" },
 ]
 
 export function getAllVideos(): Video[] {
