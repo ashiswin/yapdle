@@ -3238,7 +3238,10 @@ const videos: Video[] = [
   { id: "v3228", title: "Does GTA 6 Live Up to the Hype", thumbnailId: "Bhti3dZCtXM", added: "2026-12-07" },
   { id: "v3229", title: "So GTA 6 is Finally Here", thumbnailId: "vUPR8jtzzzQ", added: "2026-12-07" },
   { id: "v3230", title: "I'm Getting Very Wacky in GTA 6", thumbnailId: "T22J5oICxb8", added: "2026-12-08" },
-  { id: "v3231", title: "I'm Getting Very Wacky in GTA 6", thumbnailId: "T22J5oICxb8", added: "2026-12-08" },
+  { id: "v3231", title: "Mama Bear Situation is Crazy", thumbnailId: "UBeBsw9ANy0", added: "2026-12-09" },
+  { id: "v3232", title: "Psycho Bombs Video Game Store", thumbnailId: "EZDWCtavDdQ", added: "2026-12-09" },
+  { id: "v3233", title: "Psycho Bombs Video Game Store", thumbnailId: "EZDWCtavDdQ", added: "2026-12-09" },
+  { id: "v3234", title: "Mama Bear Situation is Crazy", thumbnailId: "UBeBsw9ANy0", added: "2026-12-09" },
 ]
 
 export function getAllVideos(): Video[] {
