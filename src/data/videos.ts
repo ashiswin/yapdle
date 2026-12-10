@@ -3240,8 +3240,10 @@ const videos: Video[] = [
   { id: "v3230", title: "I'm Getting Very Wacky in GTA 6", thumbnailId: "T22J5oICxb8", added: "2026-12-08" },
   { id: "v3231", title: "Mama Bear Situation is Crazy", thumbnailId: "UBeBsw9ANy0", added: "2026-12-09" },
   { id: "v3232", title: "Psycho Bombs Video Game Store", thumbnailId: "EZDWCtavDdQ", added: "2026-12-09" },
-  { id: "v3233", title: "Psycho Bombs Video Game Store", thumbnailId: "EZDWCtavDdQ", added: "2026-12-09" },
-  { id: "v3234", title: "Mama Bear Situation is Crazy", thumbnailId: "UBeBsw9ANy0", added: "2026-12-09" },
+  { id: "v3233", title: "Still Bloatmaxing in GTA 6", thumbnailId: "FGY0qhd3AsA", added: "2026-12-10" },
+  { id: "v3234", title: "Weird Gas Station Lounge Finally Shutdown", thumbnailId: "4Ey0JwQmu-c", added: "2026-12-10" },
+  { id: "v3235", title: "Weird Gas Station Lounge Finally Shutdown", thumbnailId: "4Ey0JwQmu-c", added: "2026-12-10" },
+  { id: "v3236", title: "Still Bloatmaxing in GTA 6", thumbnailId: "FGY0qhd3AsA", added: "2026-12-10" },
 ]
 
 export function getAllVideos(): Video[] {
