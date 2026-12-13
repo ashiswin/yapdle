@@ -3245,8 +3245,10 @@ const videos: Video[] = [
   { id: "v3235", title: "I'm Acting Again", thumbnailId: "X6QvqityY-s", added: "2026-12-11" },
   { id: "v3236", title: "Officer Sues 76 Year Old Woman Because He Fell", thumbnailId: "278SrMlkZNk", added: "2026-12-12" },
   { id: "v3237", title: "Getting Fat in GTA 6 was Underwhelming", thumbnailId: "rFauHJjNGPs", added: "2026-12-12" },
-  { id: "v3238", title: "Officer Sues 76 Year Old Woman Because He Fell", thumbnailId: "278SrMlkZNk", added: "2026-12-12" },
-  { id: "v3239", title: "Getting Fat in GTA 6 was Underwhelming", thumbnailId: "rFauHJjNGPs", added: "2026-12-12" },
+  { id: "v3238", title: "He Might be Having the Saddest Thanksgiving", thumbnailId: "2QnySxuM7v8", added: "2026-12-13" },
+  { id: "v3239", title: "Don't Do That", thumbnailId: "9B1ljU7lv-E", added: "2026-12-13" },
+  { id: "v3240", title: "He Might be Having the Saddest Thanksgiving", thumbnailId: "2QnySxuM7v8", added: "2026-12-13" },
+  { id: "v3241", title: "Don't Do That", thumbnailId: "9B1ljU7lv-E", added: "2026-12-13" },
 ]
 
 export function getAllVideos(): Video[] {
