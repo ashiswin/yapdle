@@ -3247,8 +3247,10 @@ const videos: Video[] = [
   { id: "v3237", title: "Getting Fat in GTA 6 was Underwhelming", thumbnailId: "rFauHJjNGPs", added: "2026-12-12" },
   { id: "v3238", title: "He Might be Having the Saddest Thanksgiving", thumbnailId: "2QnySxuM7v8", added: "2026-12-13" },
   { id: "v3239", title: "Don't Do That", thumbnailId: "9B1ljU7lv-E", added: "2026-12-13" },
-  { id: "v3240", title: "He Might be Having the Saddest Thanksgiving", thumbnailId: "2QnySxuM7v8", added: "2026-12-13" },
-  { id: "v3241", title: "Don't Do That", thumbnailId: "9B1ljU7lv-E", added: "2026-12-13" },
+  { id: "v3240", title: "Lowes Bucket Madness", thumbnailId: "E2-RgUZu0n4", added: "2026-12-15" },
+  { id: "v3241", title: "He Should Stop Going to Restaurants", thumbnailId: "bxKP0NrF8Z0", added: "2026-12-15" },
+  { id: "v3242", title: "Lowes Bucket Madness", thumbnailId: "E2-RgUZu0n4", added: "2026-12-15" },
+  { id: "v3243", title: "He Should Stop Going to Restaurants", thumbnailId: "bxKP0NrF8Z0", added: "2026-12-15" },
 ]
 
 export function getAllVideos(): Video[] {
