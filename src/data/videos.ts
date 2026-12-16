@@ -3249,8 +3249,10 @@ const videos: Video[] = [
   { id: "v3239", title: "Don't Do That", thumbnailId: "9B1ljU7lv-E", added: "2026-12-13" },
   { id: "v3240", title: "Lowes Bucket Madness", thumbnailId: "E2-RgUZu0n4", added: "2026-12-15" },
   { id: "v3241", title: "He Should Stop Going to Restaurants", thumbnailId: "bxKP0NrF8Z0", added: "2026-12-15" },
-  { id: "v3242", title: "Lowes Bucket Madness", thumbnailId: "E2-RgUZu0n4", added: "2026-12-15" },
-  { id: "v3243", title: "He Should Stop Going to Restaurants", thumbnailId: "bxKP0NrF8Z0", added: "2026-12-15" },
+  { id: "v3242", title: "This Disney Streamer is Annoying", thumbnailId: "0dIJBHaagsI", added: "2026-12-16" },
+  { id: "v3243", title: "Streaming Driver Causes Major Accident", thumbnailId: "F68Qg-ocVFA", added: "2026-12-16" },
+  { id: "v3244", title: "This Disney Streamer is Annoying", thumbnailId: "0dIJBHaagsI", added: "2026-12-16" },
+  { id: "v3245", title: "Streaming Driver Causes Major Accident", thumbnailId: "F68Qg-ocVFA", added: "2026-12-16" },
 ]
 
 export function getAllVideos(): Video[] {
