@@ -3253,8 +3253,10 @@ const videos: Video[] = [
   { id: "v3243", title: "Streaming Driver Causes Major Accident", thumbnailId: "F68Qg-ocVFA", added: "2026-12-16" },
   { id: "v3244", title: "Who Could Have Guessed This", thumbnailId: "3JhhpcuqHDs", added: "2026-12-17" },
   { id: "v3245", title: "Yuck", thumbnailId: "EAvIJWEs38Y", added: "2026-12-17" },
-  { id: "v3246", title: "Who Could Have Guessed This", thumbnailId: "3JhhpcuqHDs", added: "2026-12-17" },
-  { id: "v3247", title: "Yuck", thumbnailId: "EAvIJWEs38Y", added: "2026-12-17" },
+  { id: "v3246", title: "They're Actually Insane", thumbnailId: "6C4yQMVKEkc", added: "2026-12-18" },
+  { id: "v3247", title: "Old Women Are Falling in Love with Him", thumbnailId: "14PHViJtEs8", added: "2026-12-18" },
+  { id: "v3248", title: "Old Women Are Falling in Love with Him", thumbnailId: "14PHViJtEs8", added: "2026-12-18" },
+  { id: "v3249", title: "They're Actually Insane", thumbnailId: "6C4yQMVKEkc", added: "2026-12-18" },
 ]
 
 export function getAllVideos(): Video[] {
