@@ -3256,7 +3256,10 @@ const videos: Video[] = [
   { id: "v3246", title: "They're Actually Insane", thumbnailId: "6C4yQMVKEkc", added: "2026-12-18" },
   { id: "v3247", title: "Old Women Are Falling in Love with Him", thumbnailId: "14PHViJtEs8", added: "2026-12-18" },
   { id: "v3248", title: "My Thoughts on Blade Runner 2099", thumbnailId: "cy_6feZrjSg", added: "2026-12-19" },
-  { id: "v3249", title: "My Thoughts on Blade Runner 2099", thumbnailId: "cy_6feZrjSg", added: "2026-12-19" },
+  { id: "v3249", title: "Helping to Destroy a Scam Call Center", thumbnailId: "kTqI9cO3AlU", added: "2026-12-20" },
+  { id: "v3250", title: "GTA 6 Review", thumbnailId: "0-DbFgPfz6k", added: "2026-12-20" },
+  { id: "v3251", title: "GTA 6 Review", thumbnailId: "0-DbFgPfz6k", added: "2026-12-20" },
+  { id: "v3252", title: "Helping to Destroy a Scam Call Center", thumbnailId: "kTqI9cO3AlU", added: "2026-12-20" },
 ]
 
 export function getAllVideos(): Video[] {
