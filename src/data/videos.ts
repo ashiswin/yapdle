@@ -3258,8 +3258,8 @@ const videos: Video[] = [
   { id: "v3248", title: "My Thoughts on Blade Runner 2099", thumbnailId: "cy_6feZrjSg", added: "2026-12-19" },
   { id: "v3249", title: "Helping to Destroy a Scam Call Center", thumbnailId: "kTqI9cO3AlU", added: "2026-12-20" },
   { id: "v3250", title: "GTA 6 Review", thumbnailId: "0-DbFgPfz6k", added: "2026-12-20" },
-  { id: "v3251", title: "GTA 6 Review", thumbnailId: "0-DbFgPfz6k", added: "2026-12-20" },
-  { id: "v3252", title: "Helping to Destroy a Scam Call Center", thumbnailId: "kTqI9cO3AlU", added: "2026-12-20" },
+  { id: "v3251", title: "Twitch CEO Leaving", thumbnailId: "2EiUswYWInA", added: "2026-12-21" },
+  { id: "v3252", title: "Twitch CEO Leaving", thumbnailId: "2EiUswYWInA", added: "2026-12-21" },
 ]
 
 export function getAllVideos(): Video[] {
