@@ -3262,7 +3262,8 @@ const videos: Video[] = [
   { id: "v3252", title: "Surprisingly Good Collab", thumbnailId: "EmZL0MGtEUk", added: "2026-12-22" },
   { id: "v3253", title: "This is a Crazy Freakout", thumbnailId: "26knZ6Wmb7Y", added: "2026-12-22" },
   { id: "v3254", title: "Let's Talk About It", thumbnailId: "viG8uLeQlQw", added: "2026-12-23" },
-  { id: "v3255", title: "Let's Talk About It", thumbnailId: "viG8uLeQlQw", added: "2026-12-23" },
+  { id: "v3255", title: "Scam Call Centers Are Out of Control", thumbnailId: "2oq8Z880PKc", added: "2026-12-24" },
+  { id: "v3256", title: "Scam Call Centers Are Out of Control", thumbnailId: "2oq8Z880PKc", added: "2026-12-24" },
 ]
 
 export function getAllVideos(): Video[] {
