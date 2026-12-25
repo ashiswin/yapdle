@@ -3263,7 +3263,10 @@ const videos: Video[] = [
   { id: "v3253", title: "This is a Crazy Freakout", thumbnailId: "26knZ6Wmb7Y", added: "2026-12-22" },
   { id: "v3254", title: "Let's Talk About It", thumbnailId: "viG8uLeQlQw", added: "2026-12-23" },
   { id: "v3255", title: "Scam Call Centers Are Out of Control", thumbnailId: "2oq8Z880PKc", added: "2026-12-24" },
-  { id: "v3256", title: "Scam Call Centers Are Out of Control", thumbnailId: "2oq8Z880PKc", added: "2026-12-24" },
+  { id: "v3256", title: "Well That Was a Weird Movie", thumbnailId: "0snjvAGq5h4", added: "2026-12-25" },
+  { id: "v3257", title: "Another Streaming Driver Causes an Accident", thumbnailId: "ZjgwboMhvhs", added: "2026-12-25" },
+  { id: "v3258", title: "Well That Was a Weird Movie", thumbnailId: "0snjvAGq5h4", added: "2026-12-25" },
+  { id: "v3259", title: "Another Streaming Driver Causes an Accident", thumbnailId: "ZjgwboMhvhs", added: "2026-12-25" },
 ]
 
 export function getAllVideos(): Video[] {
