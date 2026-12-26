@@ -3265,8 +3265,10 @@ const videos: Video[] = [
   { id: "v3255", title: "Scam Call Centers Are Out of Control", thumbnailId: "2oq8Z880PKc", added: "2026-12-24" },
   { id: "v3256", title: "Well That Was a Weird Movie", thumbnailId: "0snjvAGq5h4", added: "2026-12-25" },
   { id: "v3257", title: "Another Streaming Driver Causes an Accident", thumbnailId: "ZjgwboMhvhs", added: "2026-12-25" },
-  { id: "v3258", title: "Well That Was a Weird Movie", thumbnailId: "0snjvAGq5h4", added: "2026-12-25" },
-  { id: "v3259", title: "Another Streaming Driver Causes an Accident", thumbnailId: "ZjgwboMhvhs", added: "2026-12-25" },
+  { id: "v3258", title: "Handshake Situation", thumbnailId: "ERgtpL9l7S4", added: "2026-12-26" },
+  { id: "v3259", title: "Netflix is Terrible at Marketing This", thumbnailId: "Pzimp8mLmrE", added: "2026-12-26" },
+  { id: "v3260", title: "Handshake Situation", thumbnailId: "ERgtpL9l7S4", added: "2026-12-26" },
+  { id: "v3261", title: "Netflix is Terrible at Marketing This", thumbnailId: "Pzimp8mLmrE", added: "2026-12-26" },
 ]
 
 export function getAllVideos(): Video[] {
