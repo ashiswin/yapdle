@@ -3267,8 +3267,10 @@ const videos: Video[] = [
   { id: "v3257", title: "Another Streaming Driver Causes an Accident", thumbnailId: "ZjgwboMhvhs", added: "2026-12-25" },
   { id: "v3258", title: "Handshake Situation", thumbnailId: "ERgtpL9l7S4", added: "2026-12-26" },
   { id: "v3259", title: "Netflix is Terrible at Marketing This", thumbnailId: "Pzimp8mLmrE", added: "2026-12-26" },
-  { id: "v3260", title: "Handshake Situation", thumbnailId: "ERgtpL9l7S4", added: "2026-12-26" },
-  { id: "v3261", title: "Netflix is Terrible at Marketing This", thumbnailId: "Pzimp8mLmrE", added: "2026-12-26" },
+  { id: "v3260", title: "Finding the Worst Christmas Movie Ever Made", thumbnailId: "o4r7I1S2Mc4", added: "2026-12-27" },
+  { id: "v3261", title: "Cloning Issue", thumbnailId: "P5RAqIQlyxM", added: "2026-12-27" },
+  { id: "v3262", title: "Cloning Issue", thumbnailId: "P5RAqIQlyxM", added: "2026-12-27" },
+  { id: "v3263", title: "Finding the Worst Christmas Movie Ever Made", thumbnailId: "o4r7I1S2Mc4", added: "2026-12-27" },
 ]
 
 export function getAllVideos(): Video[] {
