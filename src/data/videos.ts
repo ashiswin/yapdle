@@ -3269,8 +3269,10 @@ const videos: Video[] = [
   { id: "v3259", title: "Netflix is Terrible at Marketing This", thumbnailId: "Pzimp8mLmrE", added: "2026-12-26" },
   { id: "v3260", title: "Finding the Worst Christmas Movie Ever Made", thumbnailId: "o4r7I1S2Mc4", added: "2026-12-27" },
   { id: "v3261", title: "Cloning Issue", thumbnailId: "P5RAqIQlyxM", added: "2026-12-27" },
-  { id: "v3262", title: "Cloning Issue", thumbnailId: "P5RAqIQlyxM", added: "2026-12-27" },
-  { id: "v3263", title: "Finding the Worst Christmas Movie Ever Made", thumbnailId: "o4r7I1S2Mc4", added: "2026-12-27" },
+  { id: "v3262", title: "Is This Movie as Bad as You've Heard", thumbnailId: "qW8GHqM7drk", added: "2026-12-28" },
+  { id: "v3263", title: "New $80 Million Game Already Shutting Down", thumbnailId: "CrnbVS0qjW4", added: "2026-12-28" },
+  { id: "v3264", title: "New $80 Million Game Already Shutting Down", thumbnailId: "CrnbVS0qjW4", added: "2026-12-28" },
+  { id: "v3265", title: "Is This Movie as Bad as You've Heard", thumbnailId: "qW8GHqM7drk", added: "2026-12-28" },
 ]
 
 export function getAllVideos(): Video[] {
