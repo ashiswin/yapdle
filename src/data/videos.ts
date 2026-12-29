@@ -3271,8 +3271,10 @@ const videos: Video[] = [
   { id: "v3261", title: "Cloning Issue", thumbnailId: "P5RAqIQlyxM", added: "2026-12-27" },
   { id: "v3262", title: "Is This Movie as Bad as You've Heard", thumbnailId: "qW8GHqM7drk", added: "2026-12-28" },
   { id: "v3263", title: "New $80 Million Game Already Shutting Down", thumbnailId: "CrnbVS0qjW4", added: "2026-12-28" },
-  { id: "v3264", title: "New $80 Million Game Already Shutting Down", thumbnailId: "CrnbVS0qjW4", added: "2026-12-28" },
-  { id: "v3265", title: "Is This Movie as Bad as You've Heard", thumbnailId: "qW8GHqM7drk", added: "2026-12-28" },
+  { id: "v3264", title: "I Finally Rewatched Christmas with the Kranks", thumbnailId: "4G0B26-C0ps", added: "2026-12-29" },
+  { id: "v3265", title: "Tik Tok Auction Scams Are Wild", thumbnailId: "mNEOrRO-RUo", added: "2026-12-29" },
+  { id: "v3266", title: "I Finally Rewatched Christmas with the Kranks", thumbnailId: "4G0B26-C0ps", added: "2026-12-29" },
+  { id: "v3267", title: "Tik Tok Auction Scams Are Wild", thumbnailId: "mNEOrRO-RUo", added: "2026-12-29" },
 ]
 
 export function getAllVideos(): Video[] {
