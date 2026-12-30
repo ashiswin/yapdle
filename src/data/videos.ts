@@ -3273,8 +3273,10 @@ const videos: Video[] = [
   { id: "v3263", title: "New $80 Million Game Already Shutting Down", thumbnailId: "CrnbVS0qjW4", added: "2026-12-28" },
   { id: "v3264", title: "I Finally Rewatched Christmas with the Kranks", thumbnailId: "4G0B26-C0ps", added: "2026-12-29" },
   { id: "v3265", title: "Tik Tok Auction Scams Are Wild", thumbnailId: "mNEOrRO-RUo", added: "2026-12-29" },
-  { id: "v3266", title: "I Finally Rewatched Christmas with the Kranks", thumbnailId: "4G0B26-C0ps", added: "2026-12-29" },
-  { id: "v3267", title: "Tik Tok Auction Scams Are Wild", thumbnailId: "mNEOrRO-RUo", added: "2026-12-29" },
+  { id: "v3266", title: "Did Taco Bell Do it Again", thumbnailId: "fUHyGX45qhU", added: "2026-12-30" },
+  { id: "v3267", title: "Lizard Lady Bodycam is Wild", thumbnailId: "exW3kJ1_MyQ", added: "2026-12-30" },
+  { id: "v3268", title: "Lizard Lady Bodycam is Wild", thumbnailId: "exW3kJ1_MyQ", added: "2026-12-30" },
+  { id: "v3269", title: "Did Taco Bell Do it Again", thumbnailId: "fUHyGX45qhU", added: "2026-12-30" },
 ]
 
 export function getAllVideos(): Video[] {
