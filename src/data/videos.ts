@@ -3275,8 +3275,10 @@ const videos: Video[] = [
   { id: "v3265", title: "Tik Tok Auction Scams Are Wild", thumbnailId: "mNEOrRO-RUo", added: "2026-12-29" },
   { id: "v3266", title: "Did Taco Bell Do it Again", thumbnailId: "fUHyGX45qhU", added: "2026-12-30" },
   { id: "v3267", title: "Lizard Lady Bodycam is Wild", thumbnailId: "exW3kJ1_MyQ", added: "2026-12-30" },
-  { id: "v3268", title: "Lizard Lady Bodycam is Wild", thumbnailId: "exW3kJ1_MyQ", added: "2026-12-30" },
-  { id: "v3269", title: "Did Taco Bell Do it Again", thumbnailId: "fUHyGX45qhU", added: "2026-12-30" },
+  { id: "v3268", title: "From Barney the Dinosaur to Sexual Energy Specialist", thumbnailId: "Q-b_8aZWQmg", added: "2026-12-31" },
+  { id: "v3269", title: "She Tried a Pokemon Scam", thumbnailId: "cRKk9sWEYng", added: "2026-12-31" },
+  { id: "v3270", title: "From Barney the Dinosaur to Sexual Energy Specialist", thumbnailId: "Q-b_8aZWQmg", added: "2026-12-31" },
+  { id: "v3271", title: "She Tried a Pokemon Scam", thumbnailId: "cRKk9sWEYng", added: "2026-12-31" },
 ]
 
 export function getAllVideos(): Video[] {
