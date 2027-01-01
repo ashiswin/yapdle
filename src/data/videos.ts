@@ -3277,8 +3277,10 @@ const videos: Video[] = [
   { id: "v3267", title: "Lizard Lady Bodycam is Wild", thumbnailId: "exW3kJ1_MyQ", added: "2026-12-30" },
   { id: "v3268", title: "From Barney the Dinosaur to Sexual Energy Specialist", thumbnailId: "Q-b_8aZWQmg", added: "2026-12-31" },
   { id: "v3269", title: "She Tried a Pokemon Scam", thumbnailId: "cRKk9sWEYng", added: "2026-12-31" },
-  { id: "v3270", title: "From Barney the Dinosaur to Sexual Energy Specialist", thumbnailId: "Q-b_8aZWQmg", added: "2026-12-31" },
-  { id: "v3271", title: "She Tried a Pokemon Scam", thumbnailId: "cRKk9sWEYng", added: "2026-12-31" },
+  { id: "v3270", title: "That's a Wild Youtube Decision", thumbnailId: "RB6o6UI6Sdw", added: "2027-01-01" },
+  { id: "v3271", title: "Wasted an Hour and a Half on This", thumbnailId: "UnfOkH4nALI", added: "2027-01-01" },
+  { id: "v3272", title: "That's a Wild Youtube Decision", thumbnailId: "RB6o6UI6Sdw", added: "2027-01-01" },
+  { id: "v3273", title: "Wasted an Hour and a Half on This", thumbnailId: "UnfOkH4nALI", added: "2027-01-01" },
 ]
 
 export function getAllVideos(): Video[] {
