@@ -3279,8 +3279,10 @@ const videos: Video[] = [
   { id: "v3269", title: "She Tried a Pokemon Scam", thumbnailId: "cRKk9sWEYng", added: "2026-12-31" },
   { id: "v3270", title: "That's a Wild Youtube Decision", thumbnailId: "RB6o6UI6Sdw", added: "2027-01-01" },
   { id: "v3271", title: "Wasted an Hour and a Half on This", thumbnailId: "UnfOkH4nALI", added: "2027-01-01" },
-  { id: "v3272", title: "That's a Wild Youtube Decision", thumbnailId: "RB6o6UI6Sdw", added: "2027-01-01" },
-  { id: "v3273", title: "Wasted an Hour and a Half on This", thumbnailId: "UnfOkH4nALI", added: "2027-01-01" },
+  { id: "v3272", title: "Lobster Salad Crisis", thumbnailId: "JcPEqj__LAQ", added: "2027-01-02" },
+  { id: "v3273", title: "Most Outrageous Police Chase Ever", thumbnailId: "3-hZ2pv-61I", added: "2027-01-02" },
+  { id: "v3274", title: "Most Outrageous Police Chase Ever", thumbnailId: "3-hZ2pv-61I", added: "2027-01-02" },
+  { id: "v3275", title: "Lobster Salad Crisis", thumbnailId: "JcPEqj__LAQ", added: "2027-01-02" },
 ]
 
 export function getAllVideos(): Video[] {
